@@ -499,4 +499,9 @@ lb.onclick = () => { lb.hidden = true; };
 addEventListener("keydown", e => { if (e.key === "Escape") { closeMenu(); lb.hidden = true; emo.hidden = true; } });
 </script>
 </body>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js');
+  }
+</script>
 </html>
