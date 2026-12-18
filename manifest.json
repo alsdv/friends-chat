@@ -1,7 +1,7 @@
 {
   "name": "دردشة المجموعة",
   "short_name": "دردشة المجموعة",
-  "start_url": "/chat/",
+  "start_url": "/friends-chat/",
   "display": "standalone",
   "background_color": "#111b21",
   "theme_color": "#00a884",
